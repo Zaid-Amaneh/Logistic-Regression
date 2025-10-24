@@ -111,7 +111,7 @@ pip install numpy
 ## 🧑‍💻 Author
 
 **Zaid Amaneh**  
-Third-year IT Engineering Student | Junior Flutter Developer | Passionate about Algorithms & AI
+Fourth-year IT Engineering Student | AI Specialist | Junior Flutter Developer | Passionate about Algorithms & Machine Learning
 
 ## 🌟 Contributing
 
